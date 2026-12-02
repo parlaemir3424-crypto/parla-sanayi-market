@@ -1,0 +1,90 @@
+[
+  {
+    "id": "p01",
+    "name": "Bakır Levha & Rulo",
+    "category": "01 / COPPER",
+    "badge": "CU / COPPER",
+    "description": "Yüksek elektrik ve ısı iletkenliği, iyi şekillendirilebilirlik ve düzgün yüzey kalitesiyle elektrik, enerji ve imalat uygulamalarında kullanılan yarı mamul.",
+    "image": "assets/bakir-levha-rulo.webp",
+    "alt": "Bakır levha ve rulo",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Bakır levha ve rulo; yüksek saflıkta bakırdan haddelenen, farklı kalınlık ve genişliklerde sunulabilen endüstriyel yarı mamullerdir. Horoz Metal ürün bilgisinde bakır rulo için Cu ≥ %99,9 saflık ve yaklaşık 58 MS/m elektrik iletkenliği belirtilmektedir. Bu değerler sipariş edilecek kaliteye ait sertifika ve ürün standardıyla teyit edilmelidir.</p><h4>Öne çıkan özellikler</h4><ul><li>Yüksek elektrik ve ısı iletkenliği</li><li>Kesme, bükme, delme ve şekillendirme işlemlerine elverişlilik</li><li>Düzgün yüzey ve homojen yapı</li><li>Korozyon dayanımı ve geri dönüştürülebilirlik</li></ul><h4>Kullanım alanları</h4><p>Elektrik panoları, bara ve topraklama sistemleri, trafo ve motor sargıları, jeneratör ve güç dağıtım ekipmanları, kablo iletkenleri, eşanjörler, radyatörler ve endüstriyel sac işleme hatları.</p><h4>Ürün formları ve teklif için gerekenler</h4><p>Levha, rulo ve dar şerit. Teklif talebinde malzeme kalitesi, kalınlık, en, boy veya rulo ağırlığı, temper/sertlik, miktar ve istenen sertifika bilgilerini belirtin.</p>",
+    "active": true
+  },
+  {
+    "id": "p02",
+    "name": "Pirinç Levha & Rulo",
+    "category": "02 / BRASS",
+    "badge": "CU / ZN · BRASS",
+    "description": "Bakır-çinko alaşımı; işlenebilirlik, korozyon direnci ve estetik yüzey özellikleriyle teknik ve dekoratif üretimlerde kullanılır.",
+    "image": "assets/pirinc-levha-rulo.webp",
+    "alt": "Pirinç levha ve rulo",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Pirinç, ana alaşım elementleri bakır (Cu) ve çinko (Zn) olan bir bakır alaşımıdır. Alaşım oranı ve temper, malzemenin şekillendirme, dayanım ve yüzey özelliklerini etkiler; doğru kalite uygulama ihtiyacına göre seçilmelidir.</p><h4>Öne çıkan özellikler</h4><ul><li>İyi talaşlı işlenebilirlik ve şekillendirilebilirlik</li><li>Korozyona karşı dayanım</li><li>Elektrik ve ısı iletkenliği</li><li>Homojen yapı ve dekoratif yüzey görünümü</li></ul><h4>Kullanım alanları</h4><p>Elektrik kontakları ve terminaller, otomotiv parçaları, makine imalatı, bağlantı elemanları, pres ve derin çekme parçaları, eşanjör/soğutma bileşenleri, mimari kaplama, aksesuar ve dekoratif uygulamalar.</p><h4>Ürün formları ve teklif için gerekenler</h4><p>Levha, rulo ve şerit; ayrıca proje bazında boru, lama veya çubuk talepleri. Teklifte kalite/alaşım kodu, kalınlık, en, boy veya rulo ölçüsü, temper, miktar ve yüzey beklentisini paylaşın.</p>",
+    "active": true
+  },
+  {
+    "id": "p03",
+    "name": "Fosfor Bronz",
+    "category": "03 / PHOSPHOR BRONZE",
+    "badge": "CUSN6 / CUSN8",
+    "description": "CuSn6 ve CuSn8 fosfor bronz; yaylanma kabiliyeti, yorulma ve aşınma direnci istenen hassas mekanik ve elektriksel bileşenlerde tercih edilir.",
+    "image": "assets/fosfor-bronz.webp",
+    "alt": "Fosfor bronz rulo ve levha",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Fosfor bronz, bakır-kalay esaslı ve düşük oranlı fosfor ilaveli bir alaşımdır. CuSn6 ve CuSn8 yaygın kalite adlarıdır. Alaşım ve temper seçimi, gerekli yaylanma, dayanım ve şekillendirme performansına göre yapılmalıdır.</p><h4>Öne çıkan özellikler</h4><ul><li>İyi elastikiyet ve yaylanma davranışı</li><li>Yüksek aşınma ve yorulma direnci</li><li>Düşük sürtünme katsayısı</li><li>Korozyona karşı dayanım</li><li>Elektriksel iletkenlik ve şekillendirilebilirlik</li></ul><h4>Kullanım alanları</h4><p>Elektrik-elektronik kontakları, konnektörler, yaylı parçalar, şalter ve kontak elemanları; otomotiv ve makine sanayinde burç, yatak ve dişliler; hassas mekanik, denizcilik ve korozyona açık ortamlar.</p><h4>Ürün formları ve teklif için gerekenler</h4><p>Rulo/şerit, levha, lama ve tel. Teklifte CuSn6 veya CuSn8 kalite, kalınlık, genişlik, sertlik/temper, tolerans, miktar ve gerekiyorsa test sertifikası talebini belirtin.</p>",
+    "active": true
+  },
+  {
+    "id": "p04",
+    "name": "Bakır Lama & Bara",
+    "category": "04 / BARS & PROFILES",
+    "badge": "COPPER FLAT BAR",
+    "description": "Elektrik dağıtım ve bağlantı uygulamalarında akım taşıyan bağlantı elemanları olarak kullanılan dikdörtgen kesitli bakır profiller.",
+    "image": "assets/bakir-lama-bara.webp",
+    "alt": "Bakır lama ve bara",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Bakır lama, yüksek iletkenlikli bakırdan üretilen dikdörtgen kesitli yarı mamuldür. Bara uygulamalarında pano ve şalt sistemleri içinde akımın dağıtılması ve ekipmanların birbirine bağlanması için kullanılır.</p><h4>Öne çıkan özellikler</h4><ul><li>Yüksek elektrik ve ısı iletkenliği</li><li>Düşük elektriksel kayıp hedeflenen bağlantılar için uygun malzeme</li><li>Kesme, delme ve bükme işlemlerine elverişlilik</li><li>Kesit ve boy bazında projeye göre tedarik</li></ul><h4>Kullanım alanları</h4><p>Elektrik panoları, şalt sistemleri, topraklama hatları, trafo ve dağıtım ekipmanları, bara imalatı, makine bağlantıları, otomotiv ve raylı sistemlerde yüksek akım taşıyan komponentler.</p><h4>Teklif için gerekenler</h4><p>En × kalınlık kesiti, boy, adet veya toplam metre/kg, bakır kalite talebi, delik/işleme ihtiyacı ve yüzey beklentisini iletin.</p>",
+    "active": true
+  },
+  {
+    "id": "p05",
+    "name": "Bakır Boru",
+    "category": "05 / TUBES",
+    "badge": "PIPE & TUBE",
+    "description": "Düz boy ve kangal formlarıyla ısı transferi, soğutma ve akışkan hatları için kullanılan bakır boru ürünleri.",
+    "image": "assets/bakir-boru.webp",
+    "alt": "Bakır boru ve kangal boru",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Bakır boru; ısı iletkenliği, korozyon dayanımı ve şekillendirilebilirliği nedeniyle tesisat ve endüstriyel ısı transfer sistemlerinde kullanılan boru formunda yarı mamuldür.</p><h4>Öne çıkan özellikler</h4><ul><li>Yüksek ısı iletkenliği</li><li>İyi şekillendirilebilirlik</li><li>Uygun kalite seçildiğinde korozyon dayanımı</li><li>Düz boru ve kangal form seçenekleri</li></ul><h4>Kullanım alanları</h4><p>Isıtma-soğutma ve iklimlendirme tesisatları, klima ve soğutma sistemleri, eşanjörler, radyatörler ve endüstriyel ısı transfer ekipmanları.</p><h4>Teklif için gerekenler</h4><p>Dış çap, et kalınlığı, düz boy veya kangal uzunluğu, kalite/standart, temper, miktar ve kullanım ortamı bilgilerini belirtin.</p>",
+    "active": true
+  },
+  {
+    "id": "p06",
+    "name": "Kalaylı Bronz & Burç",
+    "category": "06 / BRONZE",
+    "badge": "BRONZE COMPONENTS",
+    "description": "Yük, sürtünme ve aşınmanın bulunduğu mekanik sistemlerde yataklama ve kaymalı hareket elemanları için bronz ürünler.",
+    "image": "assets/bronz-burc-cubuk.webp",
+    "alt": "Bronz burç ve çubuk",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Bronz burçlar, döner veya kayar milleri yataklamak ve temas yüzeylerinde kontrollü sürtünme sağlamak için kullanılan makine elemanlarıdır. Bronz alaşımının seçimi yük, hız, yağlama ve çalışma ortamına göre yapılır.</p><h4>Öne çıkan özellikler</h4><ul><li>Aşınma ve darbe dayanımı</li><li>Düşük sürtünme davranışı</li><li>Yağlamalı veya uygun tasarımda yağsız çalışma seçenekleri</li><li>İşlenebilirlik ve uzun servis ömrü potansiyeli</li></ul><h4>Kullanım alanları</h4><p>İş makineleri, tarım makineleri, pres ve CNC tezgâhları, hidrolik sistemler, vinç ve forkliftler, pompalar, vanalar, gemi ve enerji ekipmanları.</p><h4>Teklif için gerekenler</h4><p>Burç için iç çap, dış çap ve boy; boru/çubuk için dış çap, iç çap veya çap ve uzunluk; alaşım, miktar ve çalışma koşullarını belirtin.</p>",
+    "active": true
+  },
+  {
+    "id": "p07",
+    "name": "Elektrolitik Erozyon Bakırı",
+    "category": "07 / EDM MATERIAL",
+    "badge": "EDM COPPER",
+    "description": "Kalıpçılıkta elektriksel boşaltım ile işleme (EDM) süreçlerinde elektrot olarak kullanılan bakır malzeme.",
+    "image": "assets/erozyon-bakiri.webp",
+    "alt": "Elektrolitik erozyon bakırı",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Elektrolitik erozyon bakırı, EDM elektrotlarının imalatında kullanılan bakır esaslı yarı mamuldür. Elektrot tasarımı ve işleme koşulları; malzeme kalitesi, kesit ve yüzey gereksinimini belirler.</p><h4>Önemli seçim kriterleri</h4><ul><li>Elektrot geometrisi ve gerekli kesit</li><li>Elektriksel ve termal performans ihtiyacı</li><li>İşleme hassasiyeti ve yüzey beklentisi</li><li>Blok, plaka veya çubuk ölçüleri</li></ul><h4>Kullanım alanları</h4><p>Kalıpçılık, hassas takım imalatı, EDM elektrotları ve elektriksel boşaltım yöntemiyle işlenen parça üretimleri.</p><h4>Teklif için gerekenler</h4><p>Kalite, en × boy × kalınlık veya çap × boy, tolerans, miktar ve varsa teknik resim/CAD dosyasını paylaşın.</p>",
+    "active": true
+  },
+  {
+    "id": "p08",
+    "name": "Mühendislik Plastikleri",
+    "category": "08 / ENGINEERING PLASTICS",
+    "badge": "ENGINEERING PLASTICS",
+    "description": "POM ve PA6 gibi teknik polimerler; düşük ağırlık, işlenebilirlik ve uygulamaya uygun mekanik özellikler aranan makine parçalarında kullanılır.",
+    "image": "assets/muhendislik-plastikleri.webp",
+    "alt": "Mühendislik plastik levha ve çubuk",
+    "details": "<summary>Ürün açıklaması, özellikler ve kullanım alanları</summary><h4>Ürün tanımı</h4><p>Mühendislik plastikleri, standart plastiklere kıyasla belirli mekanik, tribolojik veya kimyasal performans gereksinimleri için seçilen teknik polimerlerdir. POM ve PA6 farklı sürtünme, nem alma, rijitlik ve sıcaklık davranışlarına sahiptir; birbirlerinin doğrudan alternatifi kabul edilmemelidir.</p><h4>Ürün grupları</h4><ul><li>POM (asetal): boyutsal kararlılık ve işlenebilirlik gerektiren parçalar</li><li>PA6 (poliamid): mekanik dayanım ve aşınma direnci aranan parçalar</li><li>Levha, çubuk ve talebe bağlı özel kesim formları</li></ul><h4>Kullanım alanları</h4><p>Dişli, makara, kızak, yataklama elemanı, makine parçaları, kılavuzlar ve aşınmaya maruz teknik komponentler.</p><h4>Teklif için gerekenler</h4><p>Polimer türü, renk, levha kalınlığı/en/boy veya çubuk çapı/boyu, çalışma sıcaklığı, ortam ve miktar bilgilerini iletin.</p>",
+    "active": true
+  }
+]

@@ -1,0 +1,60 @@
+PARLA SANAYİ MARKET — NETLIFY PAKETİ
+====================================
+
+YÖNETİM PANELİ
+  https://SİTE-ADRESİNİZ/yonetim.html
+  Kullanıcı adı: admin
+  Şifre: Netlify ortam değişkenlerinde senin belirleyeceğin ADMIN_PASSWORD
+
+Panelden yönetilebilenler:
+- Ürün ekleme, düzenleme, görsel değiştirme, yayına alma/gizleme ve silme
+- İşletme adresi, telefon, e-posta ve Google Haritalar arama adresi
+- İletişim ayarları ana sayfa alt bilgisinde ve iletişim sayfasında otomatik kullanılır.
+
+İLK KURULUM
+1. Netlify'de mevcut siteni aç.
+2. Site configuration / Site settings > Environment variables bölümüne gir.
+3. Şu iki değişkeni ekle:
+   ADMIN_PASSWORD = kendin belirlediğin güçlü ve benzersiz şifre (en az 12 karakter önerilir)
+   SESSION_SECRET = rastgele ve uzun gizli değer (en az 32 karakter)
+   SESSION_SECRET üretmek için bilgisayarda terminalde:
+   node -e "console.log(require('crypto').randomBytes(48).toString('hex'))"
+4. Kaydet ve yeniden deploy et.
+5. Bu ZIP'i bilgisayarında klasöre çıkar.
+6. Netlify projen GitHub'a bağlıysa dosyaları depoya aktar ve push et.
+   Git kullanmıyorsan Netlify CLI ile deploy et. Bu paket Netlify Functions ve
+   @netlify/blobs kullanır; sadece ZIP'i Drop files alanına bırakmak yeterli değildir.
+7. Deploy bittikten sonra ana sayfayı ve /yonetim.html adresini aç.
+8. Kullanıcı adı admin ve belirlediğin ADMIN_PASSWORD ile giriş yap.
+9. "İletişim bilgilerini düzenle" bölümünde adres, telefon ve e-postayı kontrol et.
+10. Bir test ürünü ekleyip ana sayfada göründüğünü doğrula.
+
+VARSAYILAN İLETİŞİM ADRESİ
+İMES San. Sit. C Blok, 303. Sk. No: 5/A, Ümraniye / İSTANBUL
+
+VERİ SAKLAMA
+- Ürünler ve iletişim ayarları Netlify Blobs içinde saklanır; deploy sırasında silinmez.
+- Başlangıç kataloğu 8 ürünle seed edilir.
+- Ürün görselleri panelden yüklenebilir (JPG/PNG/WebP, en fazla 2 MB).
+- Görseller ürün kaydına gömülü olarak saklanır.
+
+GÜVENLİK
+- Oturum HttpOnly, Secure, SameSite=Strict cookie ile 8 saat sürer.
+- Şifre yalnızca Netlify environment variable içinde tutulur; kaynak koda yazılmaz.
+- Yönetim sayfası robots için noindex olarak işaretlenmiştir; API ayrıca oturum doğrular.
+- SESSION_SECRET ve ADMIN_PASSWORD değerlerini kimseyle paylaşma.
+- Siteyi HTTPS üzerinden kullan.
+
+CANLI LME
+- Bu paketteki LME bağlantısı hâlen Metals.Dev API entegrasyonunu kullanır.
+- METALS_DEV_API_KEY değişkeni Netlify ortam değişkenlerine eklenmeden canlı veri alınamaz.
+- Kullanıcı Investing.com Türkiye erişimi aldığını belirtmiş olsa da henüz entegrasyon dokümanı,
+  API uç noktası veya resmî widget kodu paylaşılmadı. Bu nedenle Investing.com'a bağlandığı
+  iddia edilmemelidir. Entegrasyon biçimi netleşince ayrı olarak değiştirilmelidir.
+
+ÖNEMLİ SINIRLAR
+- Bu paket dosyaları günceller ve doğrulama için hazırlar; Netlify hesabına giriş yapıp
+  senin adına canlı yayın (deploy) gerçekleştiremem.
+- Canlı sitede değişikliklerin görünmesi için bu klasörün Netlify projesine deploy edilmesi gerekir.
+- Teklif formu mevcut tasarımda e-posta taslağı açar; otomatik form gönderim altyapısı değildir.
+- Ürün fotoğrafları temsilî görsellerdir; gerçek stok fotoğrafı veya sertifika değildir.

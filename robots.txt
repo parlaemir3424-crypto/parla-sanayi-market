@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /yonetim.html
+Sitemap: https://parla-sanayi-market.netlify.app/sitemap.xml
